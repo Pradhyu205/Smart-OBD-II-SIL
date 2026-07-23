@@ -1,0 +1,20 @@
+# secrets / local config
+influx.env
+.env
+*api*.txt
+# python
+.venv/
+__pycache__/
+*.pyc
+# large raw logs (keep converters, not the raw recordings)
+*.mf4
+*.MF4
+*.mdf
+# editor / OS
+.vscode/
+.idea/
+Thumbs.db
+*.lnk
+# CSS Electronics-derived datasets are not redistributed (vendor request)
+data/*.csv
+data/**/*.csv
