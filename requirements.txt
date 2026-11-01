@@ -1,0 +1,8 @@
+# Run `pip freeze` in your working .venv and pin exact versions before submission.
+# The frozen model (models/*.joblib) must be loaded with the scikit-learn version it was saved with.
+numpy
+pandas
+scikit-learn
+joblib
+influxdb-client
+python-dotenv
