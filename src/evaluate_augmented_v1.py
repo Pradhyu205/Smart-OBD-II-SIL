@@ -18,9 +18,9 @@ import pandas as pd
 import joblib
 
 ROOT = Path(__file__).resolve().parent.parent   # repo root (this file lives in src/)
-INPUT = ROOT / "data" / "archive" / "vehicle_dataset_augmented_v1_A0-A5.csv"
+INPUT = ROOT / "data" / "vehicle_dataset_augmented_v1_1.csv"
 MODEL = ROOT / "models" / "frozen_kmeans_teda9_model.joblib"
-OUT = ROOT / "results" / "v1_A0-A5_test1"
+OUT = ROOT / "results" / "v1_1_A0-A6"
 WINDOW_S = 30
 STEP_S = 5
 MIN_SAMPLES = 24
